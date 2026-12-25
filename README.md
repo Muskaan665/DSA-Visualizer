@@ -21,27 +21,39 @@ Data Structures & Algorithms Visualizer is a graphical learning application buil
 - 🎨 Visual Feedback — highlighted elements help explain each operation.
 - 🪟 Graphical Interface — interactive windows, input, and navigation.
 🧩 Visualization Modules
+Explore each module below to see what it demonstrates.
 1. Array Visualizer
+What you can explore:
 Explore array operations and understand how elements are stored and accessed.
 2. Stack Visualizer
+What you can explore:
 Understand PUSH, POP, and PEEK operations using a visual stack.
 3. Queue Visualizer
+What you can explore:
 Explore enqueue and dequeue operations and see how queue elements move.
 4. Singly Linked List
+What you can explore:
 Follow node connections and understand pointer changes during list operations.
 5. Circular Doubly Linked List
+What you can explore:
 Explore circular, two-way connections between nodes and navigate forward and backward.
 6. Fibonacci Visualizer
+What you can explore:
 View recursive Fibonacci calculations step by step.
 7. Linear Search Visualizer
+What you can explore:
 Follow the sequential search process as elements are checked one by one.
 8. Binary Search Visualizer
+What you can explore:
 Observe how the low, mid, and high pointers update during searching.
 9. Bubble Sort Visualizer
+What you can explore:
 Watch adjacent elements being compared and swapped during sorting.
 10. Quick Sort Visualizer
+What you can explore:
 Follow pivot selection and partitioning as the array is sorted.
-🛠️ Technologies Used
+🛠️ Technology Stack
+The project uses the following tools and technologies:
 - C++ — application logic and algorithm implementation.
 - SFML 3 — graphics, window management, text, shapes, and interaction.
 - Standard C++ Library — containers and utilities such as vector, string, and algorithms.
