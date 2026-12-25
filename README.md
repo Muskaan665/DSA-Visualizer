@@ -160,7 +160,7 @@ This project demonstrates how common data structures and algorithms work through
 👨‍💻 Author
 
 
--  [Muskaan Tauseef](https://github.com/Muskaan665)
+-  [Muskaan](https://github.com/Muskaan665)
 - Amat-ur-Rahman Asma Ahmed
 - Faiza Nisar
 - Saba Zehra
