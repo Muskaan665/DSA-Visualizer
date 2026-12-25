@@ -27,69 +27,82 @@ Data Structures & Algorithms Visualizer is a graphical learning application buil
 
 
 
-🧩 Visualization Modules
 
--Explore the modules below to understand what each one demonstrates.
+## 📸 Screenshots
 
+### 1. Home Page
+![Home Page](screenshots/home.png.png)
 
-1. Array Visualizer
-   
- What You Can Explore:
+### 2. Array Visualizer
+**What You Can Explore:**
 - Array operations.
 - How elements are stored and accessed.
-2. Stack Visualizer
-  
-  What You Can Explore:
-- PUSH, POP, and PEEK operations.
-- How elements are added to and removed from a stack.
- 
-3. Queue Visualizer
-   
-  What You Can Explore:
-- Enqueue and dequeue operations.
-- How elements move through a queue.
-  
-4. Singly Linked List
-   
- What You Can Explore:
+
+![Array](screenshots/array.png.png)
+
+### 3. Singly Linked List
+**What You Can Explore:**
 - Connections between nodes.
 - Pointer changes during linked-list operations.
-  
-5. Circular Doubly Linked List
-  
-  What You Can Explore:
+
+![Singly Linked List](screenshots/singlyll.png.png)
+
+### 4. Circular Doubly Linked List
+**What You Can Explore:**
 - Circular, two-way connections between nodes.
 - Forward and backward navigation.
-  
-6. Fibonacci Visualizer
-   
-  What You Can Explore:
-- Recursive Fibonacci calculations.
-- The sequence of steps used to calculate Fibonacci values.
-  
-7. Linear Search Visualizer
-   
-  What You Can Explore:
+
+![Circular Doubly Linked List](screenshots/circulardoublyll.png.png)
+
+### 5. Stack Visualizer
+**What You Can Explore:**
+- PUSH, POP, and PEEK operations.
+- How elements are added to and removed from a stack.
+
+![Stack](screenshots/stack.png.png)
+
+### 6. Queue Visualizer
+**What You Can Explore:**
+- Enqueue and dequeue operations.
+- How elements move through a queue.
+
+![Queue](screenshots/queue.png.png)
+
+### 7. Linear Search Visualizer
+**What You Can Explore:**
 - Sequential searching.
 - How elements are checked one by one.
-  
-8. Binary Search Visualizer
-   
-  What You Can Explore:
+
+![Linear Search](screenshots/linearsearch.png.png)
+
+### 8. Binary Search Visualizer
+**What You Can Explore:**
 - Low, mid, and high pointer updates.
 - How the search range changes during each step.
-  
-9. Bubble Sort Visualizer
-    
-What You Can Explore:
+
+![Binary Search](screenshots/binarysearch.png.png)
+
+### 9. Bubble Sort Visualizer
+**What You Can Explore:**
 - Comparisons between adjacent elements.
 - Swapping elements during sorting.
-  
-10. Quick Sort Visualizer
-    
-  What You Can Explore:
+
+![Bubble Sort](screenshots/bubblesort.png.png)
+
+### 10. Quick Sort Visualizer
+**What You Can Explore:**
 - Pivot selection.
 - Partitioning the array during sorting.
+
+![Quick Sort](screenshots/quicksort.png.png)
+
+### 11. Fibonacci Visualizer
+**What You Can Explore:**
+- Recursive Fibonacci calculations.
+- The sequence of steps used to calculate Fibonacci values.
+
+![Fibonacci](screenshots/fibonacci.png.png)
+
 
 
 🛠️ Technology Stack
