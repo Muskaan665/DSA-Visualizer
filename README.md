@@ -1,75 +1,112 @@
-# DSA Visualizer
 
-An interactive desktop app that shows how data structures and algorithms work, step by step. Built as a 3rd semester project in C++ with SFML.
+🚀 Data Structures & Algorithms Visualizer
+Learn. Explore. Visualize.
+An interactive C++ desktop application that brings fundamental data structures and algorithms to life through step-by-step visual demonstrations.
+  
 
-## Purpose
-Data structures are easier to understand when you can watch them change. This app animates each operation and explains what is happening at every step.
+📖 About The Project
+Data Structures & Algorithms Visualizer is a graphical learning application built with C++ and SFML. It provides a menu-driven interface where users can select a data structure or algorithm and observe how it works through visual states, highlighted elements, pointers, and step-by-step demonstrations.
+✨ Features
+🧭 Interactive Home Screen — choose from 10 visualization modules.
+📦 Array Visualizer — explore array operations.
+📚 Stack Visualizer — understand PUSH, POP, and PEEK.
+🚶 Queue Visualizer — explore enqueue and dequeue.
+🔗 Singly Linked List — follow node connections and pointer changes.
+🔄 Circular Doubly Linked List — explore forward and backward links.
+🌿 Fibonacci Visualizer — view recursive Fibonacci calculations.
+🔎 Linear Search — follow sequential searching.
+🎯 Binary Search — observe low, mid, and high pointer updates.
+🫧 Bubble Sort — watch comparisons and swaps.
+⚡ Quick Sort — follow pivot selection and partitioning.
+🎨 Visual Feedback — highlighted elements help explain each operation.
+🪟 Graphical Interface — interactive windows, input, and navigation.
+🧩 Visualization Modules
+#
+Module
+What you can explore
+1
+Array Visualizer
+Array operations
+2
+Stack Visualizer
+PUSH, POP, and PEEK
+3
+Queue Visualizer
+Enqueue and dequeue
+4
+Singly Linked List
+Node links and operations
+5
+Circular Doubly Linked List
+Circular, two-way connections
+6
+Fibonacci Visualizer
+Recursive Fibonacci sequence
+7
+Linear Search Visualizer
+Sequential search
+8
+Binary Search Visualizer
+Low, mid, and high pointers
+9
+Bubble Sort Visualizer
+Adjacent comparisons and swaps
+10
+Quick Sort Visualizer
+Pivot-based partitioning
 
-## Demo
-<!-- Delete this line and drag your MP4 video here -->
+🛠️ Technologies Used
+C++ — application logic and algorithm implementation.
+SFML 3 — graphics, window management, text, shapes, and interaction.
+Standard C++ Library — containers and utilities such as vector, string, and algorithms.
+💻 Requirements
+A C++17-compatible compiler.
+SFML 3 installed and configured.
+An IDE or build environment such as Visual Studio or VS Code.
+A supported desktop environment for SFML graphics windows.
+🚀 Getting Started
+1. Clone the repository
+git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
+2. Open the project folder
+cd YOUR-REPOSITORY
+3. Install and configure SFML
+Install SFML 3 for your operating system and configure its include and library paths in your C++ IDE/build environment.
+Link these SFML components:
+sfml-graphics
+sfml-window
+sfml-system
+4. Add all source files to your build
+Include the application entry point and all module implementation files. The home screen calls the ten module functions, so their definitions must be included when compiling and linking.
+5. Build and run
+Build the project using your configured C++ IDE or build system, then run the generated executable.
+Note: The supplied code document does not specify the repository's exact source filenames, build-system files, or SFML installation paths. Configure the build using the actual files in your GitHub repository.
+🎮 How to Use
+Launch the application.
+Select one of the ten modules from the home screen.
+Follow the prompts shown in the selected visualizer.
+Enter values when requested.
+Follow the on-screen instructions and watch the operations or algorithm steps.
+Use the Back button to return to the home screen.
+Some modules use timed animation, while others allow you to advance through algorithm steps using the controls shown in the application.
+🎥 Project Demo
+Watch the complete project demonstration below:
+<!-- Replace this placeholder with the MP4 URL uploaded to GitHub. -->
 
-## Modules
-| Module | What you can do | Limit |
-|---|---|---|
-| Array | Insert and delete at the beginning or end | 5 starting values |
-| Stack | Push, pop and peek, with overflow and underflow messages | 5 items |
-| Queue (linked list) | Enqueue and dequeue | 5 nodes |
-| Singly Linked List | Insert and delete at a position | 15 nodes |
-| Circular Doubly Linked List | Insert and delete at a position, with `next` and `prev` links | 15 nodes |
-| Fibonacci | Follow the recursion tree | n from 0 to 7 |
-| Linear Search | Find every occurrence of a value | 20 elements |
-| Binary Search | Track `low`, `mid` and `high` on a sorted array | 20 elements |
-| Bubble Sort | Watch comparisons and swaps | 20 elements |
-| Quick Sort | Watch pivot placement and pointers | 20 elements |
-
-## Controls
-Choose a module from the home screen with the mouse, and use **Back** to return. Each screen shows its own instructions. In step-by-step modules, press **SPACE** to move to the next step.
-
-## Technology Stack
-- **Language:** C++17
-- **Graphics library:** SFML 3
-- **Platform:** Windows
-
-## Clone the Repository
-```bash
-git clone https://github.com/YOUR-USERNAME/DSA-Visualizer.git
-cd DSA-Visualizer
+▶️ Watch the Project Demo
+Adding your video: Upload the MP4 using the GitHub issue or discussion editor, then copy the generated https://github.com/user-attachments/assets/... URL and replace the placeholder above. GitHub can render supported uploaded MP4 videos inline when the video URL is placed on its own line in the README:
+```markdown
+https://github.com/user-attachments/assets/YOUR-VIDEO-ID
 ```
-No Git? Click **Code** > **Download ZIP** on the repository page and unzip it.
 
-## Build and Run
+🔤 Font Note
+The application attempts to load the Poetsen One font and then falls back to Arial on Windows. If the font does not load, provide the required font file or update the font path in the source code to a valid location on your system.
+🎯 Project Purpose
+This project demonstrates how common data structures and algorithms work through interactive visual representations. It is intended as a learning aid for students studying data structures, searching, sorting, and recursion.
+👨‍💻 Author
+YOUR NAME
+GitHub: @YOUR-USERNAME
 
-### Option 1: MSYS2 (UCRT64 terminal)
-```bash
-pacman -S mingw-w64-ucrt-x86_64-gcc mingw-w64-ucrt-x86_64-sfml
-g++ -std=c++17 *.cpp -o DSAVisualizer -lsfml-graphics -lsfml-window -lsfml-system
-./DSAVisualizer
-```
+⭐ If you find this project useful, consider giving it a star!
+Made with ❤️ using C++ and SFML.
+</div>
 
-### Option 2: Visual Studio
-1. Download SFML 3 from https://www.sfml-dev.org/download/ (match your compiler).
-2. Create an empty C++ project and add all the `.cpp` files.
-3. Set the language standard to C++17 or newer.
-4. Add SFML's `include` and `lib` folders, and link the graphics, window and system libraries.
-5. Copy the SFML DLLs next to the `.exe`, then run.
-
-The app uses the Poetsen One font if it finds `PoetsenOne-Regular.ttf`, and Arial otherwise.
-
-## Project Structure
-```
-main.cpp                      Home screen and menu
-ArrayVisualizer.cpp
-Stack.cpp
-Queue.cpp
-SinglyLinkedList.cpp
-CircularDoublyLinkedList.cpp
-Fibonacci.cpp
-LinearSearch.cpp
-BinarySearch.cpp
-BubbleSort.cpp
-QuickSort.cpp
-```
-
-## Contributors
-- **Your Name** ([@YOUR-USERNAME](https://github.com/YOUR-USERNAME))
-- **Teammate Name**
