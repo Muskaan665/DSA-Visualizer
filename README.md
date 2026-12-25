@@ -1,8 +1,11 @@
+<div align="center">
 
 🚀 Data Structures & Algorithms Visualizer
 Learn. Explore. Visualize.
 An interactive C++ desktop application that brings fundamental data structures and algorithms to life through step-by-step visual demonstrations.
   
+</div>
+
 
 📖 About The Project
 Data Structures & Algorithms Visualizer is a graphical learning application built with C++ and SFML. It provides a menu-driven interface where users can select a data structure or algorithm and observe how it works through visual states, highlighted elements, pointers, and step-by-step demonstrations.
@@ -105,6 +108,8 @@ This project demonstrates how common data structures and algorithms work through
 👨‍💻 Author
 YOUR NAME
 GitHub: @YOUR-USERNAME
+
+<div align="center">
 
 ⭐ If you find this project useful, consider giving it a star!
 Made with ❤️ using C++ and SFML.
